@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="name">GetHostNameJAVAsvc</value>
+  <value name="encodeutf8">true</value>
+  <value name="body">dHJ5IHsKCgkJU3lzdGVtLm91dC5wcmludGxuKCJTdGFydGluZyBzZXJ2aWNlIGV4ZWN1dGlvbi4u
+LiIpOwoKICAgICAgICAvL1N0cmluZyBob3N0bmFtZSA9IEluZXRBZGRyZXNzLmdldExvY2FsSG9z
+dCgpLmdldEhvc3ROYW1lKCkgKyAiKipOZXcqKiI7CiAgICAgICAgU3RyaW5nIGhvc3RuYW1lID0g
+SW5ldEFkZHJlc3MuZ2V0TG9jYWxIb3N0KCkuZ2V0SG9zdE5hbWUoKTsKICAgICAgICBJRGF0YUN1
+cnNvciBjdXJzb3IgPSBwaXBlbGluZS5nZXRDdXJzb3IoKTsKICAgICAgICBjdXJzb3IuaW5zZXJ0
+QWZ0ZXIoImhvc3ROYW1lIiwgaG9zdG5hbWUpOwogICAgICAgIGN1cnNvci5kZXN0cm95KCk7CiAg
+ICAgICAgCgogICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigiQ29tcGxldGluZyBzZXJ2aWNlIGV4
+ZWN1dGlvbi4uLiIpOwoKICAgIH0gY2F0Y2ggKEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgdGhyb3cg
+bmV3IFNlcnZpY2VFeGNlcHRpb24oIlVuYWJsZSB0byBnZXQgaG9zdG5hbWU6ICIgKyBlLmdldE1l
+c3NhZ2UoKSk7CiAgICB9</value>
+</Values>
